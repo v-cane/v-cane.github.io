@@ -32,7 +32,7 @@ This section describes the overall requirements for the site.
 - 🔲 The home page has no page-title heading; its sections are H2s
 - 🔲 When a page loads, screen reader focus is placed on the first H2 of the main content (as on the CAOS site)
 - 🔲 Browser tab title: "[Page name] — VCane" (home page: "VCane — Virtual Contactless Haptic Wayfinding for Blind Travelers")
-- 🔲 Footer contains:
+- ✅ Footer contains:
   - Link to the accessibility statement
   - Date and time of the latest site build, in Pacific time, in a readable format such as "December 10, 2026, 1:48 PM PT"
   - License: content under CC BY 4.0, site code under the MIT License (`LICENSE-CONTENT` and `LICENSE` files in the repo)

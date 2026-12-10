@@ -4,6 +4,8 @@ description: >-
   VCane is a hand-held device concept that uses directional haptic
   feedback to simulate a white cane without physical contact.
 lang: en
+# Build timestamps in the footer are shown in Pacific time.
+timezone: America/Los_Angeles
 baseurl: ""
 url: "https://v-cane.github.io"
 repo: v-cane/v-cane.github.io
