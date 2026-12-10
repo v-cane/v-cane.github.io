@@ -5,11 +5,13 @@
 ## How we'll work
 
 - Each step below becomes a GitHub issue in `v-cane/v-cane.github.io` once the repo exists. Each issue has a Summary, Scope, Dependencies, Test plan, and Reference (the spec section it implements).
-- Each step lands in its own pull request from a feature branch. Exception: step 1 has to commit straight to `main`, because the repo starts empty.
-- Testing a pull request live: switch the GitHub Pages source to the feature branch, trigger a Pages build, and wait until it reports "built" before saying the site is ready to test. This is the same routine as on the CAOS site. After merging, Pages goes back to `main`.
+- Development happens on a long-lived `dev` branch, and GitHub Pages serves the site from `dev`. Pushing to `dev` rebuilds the live site for testing, so the Pages source never has to be switched. (Steps 1–3 used per-step feature branches; we switched to `dev` on December 10, 2026.)
+- Each step gets its own pull request from `dev` into `main`, which closes that step's issue. Only one step is in progress at a time. Josh approves each merge; `main` is the reviewed version of the site.
+- After each merge, `dev` is fast-forwarded to `main` so the next pull request shows only the new step's changes. Never delete `dev`: GitHub Pages turns off entirely if its source branch is deleted.
+- After each push, wait until the Pages build reports "built" for that commit before saying the site is ready to test.
 - Each pull request description includes a "Verified" section that lists the tests actually run (build output, accessibility tree, screenshots, zoom checks), not just what changed.
 - When a step is merged, its spec items change from 🔲 to ✅.
-- Until step 8, the site is served at `https://v-cane.github.io/`. Testing a feature branch there doesn't affect vcane.org.
+- Until step 8, the site is served at `https://v-cane.github.io/`, so work in progress there doesn't affect vcane.org.
 
 ## Steps
 
@@ -116,6 +118,7 @@
   - Enforce HTTPS once the certificate is issued
 - **Dependencies:** step 7.
 - **Josh's part:** the DNS changes, because they're made at the registrar, under your account.
+- **Decision needed first:** while Pages serves `dev`, anything pushed to `dev` appears on vcane.org right away. Choose between switching Pages to `main` for good (and testing new work locally) or continuing to serve `dev` and accepting that the public site shows work in progress.
 - **Test plan:**
   - `https://vcane.org` and `https://www.vcane.org` both load the site over HTTPS
   - `v-cane.github.io` redirects to vcane.org

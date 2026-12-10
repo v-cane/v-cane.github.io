@@ -19,8 +19,8 @@ This section describes the overall requirements for the site.
 ### Site template (applies to all pages)
 
 - 🔲 Banner: VCane logo (when available) and "VCane" as the H1, with the tag line "Virtual Contactless Haptic Wayfinding for Blind Travelers". Until a logo file exists, the banner is text only.
-- 🔲 Skip to main content link
-- 🔲 Navigation menu, listing the pages in site-map order
+- ✅ Skip to main content link
+- ✅ Navigation menu, listing the pages in site-map order
   - Markup: a `<nav aria-label="Main">` landmark containing a plain list of links; no heading inside the nav
   - Source order: banner, nav, main, footer (screen reader reading order is the same at every screen width)
   - Wide screens: vertical menu in a left sidebar. The sidebar may stay fixed while the page scrolls only on wide screens.
@@ -28,10 +28,10 @@ This section describes the overall requirements for the site.
   - Links in the horizontal row keep enough padding and spacing to be easy targets for touch and for low-vision users
   - Content reflows without horizontal scrolling at 400% zoom
   - Testing: NVDA, plus browser zoom at 200% and 400%
-- 🔲 Each page except the home page has its title as an H2, with H3 and deeper used for structure within the page
-- 🔲 The home page has no page-title heading; its sections are H2s
-- 🔲 When a page loads, screen reader focus is placed on the first H2 of the main content (as on the CAOS site)
-- 🔲 Browser tab title: "[Page name] — VCane" (home page: "VCane — Virtual Contactless Haptic Wayfinding for Blind Travelers")
+- ✅ Each page except the home page has its title as an H2, with H3 and deeper used for structure within the page
+- ✅ The home page has no page-title heading; its sections are H2s
+- ✅ When a page loads, screen reader focus is placed on the first H2 of the main content (as on the CAOS site)
+- ✅ Browser tab title: "[Page name] — VCane" (home page: "VCane — Virtual Contactless Haptic Wayfinding for Blind Travelers")
 - ✅ Footer contains:
   - Link to the accessibility statement
   - Date and time of the latest site build, in Pacific time, in a readable format such as "December 10, 2026, 1:48 PM PT"
@@ -71,11 +71,11 @@ This section describes the overall requirements for the site.
 
 ### Site map
 
-- 🔲 Home: why, how, who, when, where
-- 🔲 Purpose: expanded use cases
-- 🔲 How it Works: mechanics, sensors, UX
-- 🔲 Community: the Berkeley team, invitation to contribute
-- 🔲 FAQs
+- ✅ Home: why, how, who, when, where
+- ✅ Purpose: expanded use cases
+- ✅ How it Works: mechanics, sensors, UX
+- ✅ Community: the Berkeley team, invitation to contribute
+- ✅ FAQs
 - 🔲 Accessibility Statement (linked from the footer, not listed in the navigation menu)
 
 Pages without finished content go live at launch with a short note saying that content is coming soon, so the site's structure is visible from the start.
