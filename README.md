@@ -4,6 +4,10 @@ Source for the VCane project website, built with Jekyll and published with GitHu
 
 VCane is a hand-held device concept that uses directional haptic feedback to simulate the experience of a white cane, without physical contact. It is a disability-led open-source project.
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to edit pages, add images, and propose changes.
+
 ## Licenses
 
 - Site content: [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CONTENT)

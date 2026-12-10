@@ -18,6 +18,7 @@ exclude:
   - v-cane-site-requirements.md
   - v-cane-work-plan.md
   - README.md
+  - CONTRIBUTING.md
   - LICENSE
   - LICENSE-CONTENT
   - Gemfile
