@@ -1,3 +1,28 @@
+{%- if page.url == "/" -%}
+  {%- assign issue_page = "Home" -%}
+{%- else -%}
+  {%- assign issue_page = page.title | default: page.url -%}
+{%- endif -%}
+{%- assign page_url = page.url | absolute_url -%}
+{%- capture issue_body -%}
+Describe the problem or suggestion here:
+
+
+
+---
+Page: [{{ issue_page }}]({{ page_url }})
+{%- endcapture -%}
+{%- assign issue_title = "Issue on page: " | append: issue_page -%}
 <footer class="site-footer">
-  <p>Footer content coming soon.</p>
+  <ul class="footer-links">
+    <li><a href="{{ '/accessibility/' | relative_url }}">Accessibility statement</a></li>
+    <li><a href="https://github.com/{{ site.repo }}/issues/new?title={{ issue_title | url_encode }}&amp;body={{ issue_body | url_encode }}">File an issue on GitHub</a></li>
+  </ul>
+  <p>
+    Content licensed under
+    <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+    Site code licensed under the
+    <a href="https://github.com/{{ site.repo }}/blob/main/LICENSE">MIT License</a>.
+  </p>
+  <p>Site last built: <time datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: "%B %-d, %Y, %-I:%M %p" }} PT</time></p>
 </footer>

@@ -95,6 +95,15 @@ img { max-width: 100%; height: auto; }
   border-top: 1px solid #6b7785;
   padding: 1em 1.5em;
 }
+.site-footer .footer-links {
+  list-style: none;
+  margin: 0 0 0.75em;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em 2em;
+}
+.site-footer p { margin: 0.5em 0; }
 
 /* Narrow screens and high zoom: nav becomes a wrapping row above content */
 @media (max-width: 47.99em) {

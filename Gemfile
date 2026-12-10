@@ -5,3 +5,4 @@ gem "csv"
 gem "bigdecimal"
 gem "webrick"
 gem "wdm", ">= 0.1.0", platforms: [:windows]
+gem "tzinfo-data", platforms: [:windows]
