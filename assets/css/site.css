@@ -1,0 +1,122 @@
+/* VCane site styles.
+   Palette (all text pairs meet 4.5:1 or better; see the PR for measured ratios):
+     --text        #1a1a1a  body text on white
+     --bg          #ffffff  page background
+     --brand       #0b3d6e  banner background, current-page marker
+     --link        #0a4f99  links on white and on --nav-bg
+     --nav-bg      #eef2f6  navigation background
+     --focus       #c25100  focus ring (3:1+ against white and --nav-bg)
+*/
+:root {
+  --text: #1a1a1a;
+  --bg: #ffffff;
+  --brand: #0b3d6e;
+  --on-brand: #ffffff;
+  --link: #0a4f99;
+  --nav-bg: #eef2f6;
+  --focus: #c25100;
+  --sidebar-width: 14em;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { font-size: 100%; } /* 16px default; respects user font settings */
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* Links: always underlined, so color is never the only cue */
+a { color: var(--link); text-decoration: underline; text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 0.15em; }
+
+/* Focus ring: thick and visible on every background */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+/* Headings and main receive focus by script on page load; no ring there */
+[tabindex="-1"]:focus { outline: none; }
+
+/* Skip link: hidden until focused */
+.skip-link {
+  position: absolute;
+  left: 0;
+  top: -100em;
+  z-index: 100;
+  padding: 0.75em 1.25em;
+  background: var(--brand);
+  color: var(--on-brand);
+  font-weight: bold;
+}
+.skip-link:focus { top: 0; }
+
+/* Banner */
+.site-banner {
+  background: var(--brand);
+  color: var(--on-brand);
+  padding: 1em 1.5em;
+}
+.site-title { margin: 0; font-size: 2.25rem; line-height: 1.2; }
+.site-tagline { margin: 0.25em 0 0; font-size: 1.125rem; }
+
+/* Navigation: shared */
+.site-nav { background: var(--nav-bg); }
+.site-nav ul { list-style: none; margin: 0; padding: 0; }
+.site-nav a,
+.site-nav .nav-current {
+  display: block;
+  padding: 0.6em 1em;
+  font-size: 1.0625rem;
+}
+.site-nav .nav-current {
+  font-weight: bold;
+  color: var(--on-brand);
+  background: var(--brand);
+  /* Non-color cues: bold, inverted, and a white stripe on the left edge */
+  box-shadow: inset 0.4em 0 0 var(--on-brand);
+}
+
+/* Main content */
+.site-main { padding: 1.5em; max-width: 48em; }
+.site-main h2 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.75em; }
+.site-main h3 { font-size: 1.375rem; margin: 1.5em 0 0.5em; }
+.site-main h4 { font-size: 1.125rem; margin: 1.25em 0 0.5em; }
+.site-main h2 ~ h2 { margin-top: 1.5em; }
+img { max-width: 100%; height: auto; }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid #6b7785;
+  padding: 1em 1.5em;
+}
+
+/* Narrow screens and high zoom: nav becomes a wrapping row above content */
+@media (max-width: 47.99em) {
+  .site-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25em;
+    padding: 0.5em;
+  }
+  .site-main { padding: 1em; }
+  .site-title { font-size: 1.75rem; }
+}
+
+/* Wide screens: vertical sidebar on the left */
+@media (min-width: 48em) {
+  .site-body {
+    display: flex;
+    align-items: stretch;
+  }
+  .site-nav {
+    flex: 0 0 var(--sidebar-width);
+    padding: 1em 0;
+  }
+  .site-main { flex: 1 1 auto; padding: 1.5em 2em; }
+}

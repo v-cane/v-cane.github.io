@@ -1,0 +1,11 @@
+# Main navigation, in site-map order.
+- title: Home
+  url: /
+- title: Purpose
+  url: /purpose/
+- title: How it Works
+  url: /how-it-works/
+- title: Community
+  url: /community/
+- title: FAQs
+  url: /faqs/

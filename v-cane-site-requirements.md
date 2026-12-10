@@ -8,13 +8,13 @@ This section describes the overall requirements for the site.
 
 ### The basics
 
-- 🔲 GitHub organization: `v-cane`
-- 🔲 Site repository: `v-cane/v-cane.github.io` (the organization site), local clone at `C:\Users\joshu\Dropbox\VCane\v-cane-site`
-- 🔲 Built with Jekyll on GitHub Pages
+- ✅ GitHub organization: `v-cane`
+- ✅ Site repository: `v-cane/v-cane.github.io` (the organization site), local clone at `C:\Users\joshu\Dropbox\VCane\v-cane-site`
+- ✅ Built with Jekyll on GitHub Pages
 - 🔲 Custom domain: vcane.org (we own it), configured with a `CNAME` file and DNS records, HTTPS enforced
-- 🔲 This requirements file lives in the repo root and is excluded from the Jekyll build (internal document, not a published page)
+- ✅ This requirements file lives in the repo root and is excluded from the Jekyll build (internal document, not a published page)
 - 🔲 The site's starting point is the CAOS site (`center4aos/caostest`): reuse its accessibility patterns, footer feedback link, and build setup, adapted to the VCane layout below
-- 🔲 No analytics, tracking, or cookies
+- ✅ No analytics, tracking, or cookies
 
 ### Site template (applies to all pages)
 
