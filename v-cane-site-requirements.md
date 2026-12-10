@@ -36,7 +36,7 @@ This section describes the overall requirements for the site.
   - Link to the accessibility statement
   - Date and time of the latest site build, in Pacific time, in a readable format such as "December 10, 2026, 1:48 PM PT"
   - License: content under CC BY 4.0, site code under the MIT License (`LICENSE-CONTENT` and `LICENSE` files in the repo)
-  - "File an issue" link that opens a new GitHub issue in the site repo, with the issue title and body pre-filled with the current page's name and URL (as on the CAOS site). GitHub issues are the only feedback channel; there is no contact form or email address.
+  - "File an issue" link that opens a new GitHub issue in the site repo, with the issue title and body pre-filled with the current page's name and URL (as on the CAOS site). There is no contact form; the accessibility statement also gives accessibility@vcane.org for people who don't use GitHub.
 - 🔲 A 404 page using the site template, with a link to the home page
 
 ### Visual design
@@ -52,7 +52,7 @@ This section describes the overall requirements for the site.
 - 🔲 The navigation menu shows the current page both visually (color plus a non-color cue such as bold or an underline) and to screen readers (`aria-current="page"`)
 - 🔲 Full keyboard access with a visible focus indicator
 - 🔲 Landmarks: banner, navigation, main, and footer (contentinfo)
-- 🔲 Accessibility statement link leads to `accessibility.md`
+- ✅ Accessibility statement link leads to `accessibility.md`
 - Media accessibility (captions, audio description) is not a requirement at this stage.
 
 ### Not needed
@@ -144,5 +144,5 @@ VCane is a disability-led open-source project. We welcome contributors and colla
 
 ### Accessibility Statement
 
-- 🔲 Adapted from the CAOS accessibility statement and kept very simple: our commitment, what we've done, known limitations, and how to report a problem (the "File an issue" link)
-- 🔲 Josh reviews the accessibility statement text before it is pushed to GitHub
+- ✅ Adapted from the CAOS accessibility statement and kept very simple: our commitment, what we've done, known limitations, and how to report a problem (the "File an issue" link, or email to accessibility@vcane.org)
+- ✅ Josh reviews the accessibility statement text before it is pushed to GitHub
