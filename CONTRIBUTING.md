@@ -17,11 +17,15 @@ Thank you for helping build the VCane website. This guide explains how to edit p
 - The navigation menu is listed in `_data/navigation.yml`. You won't usually need to change it.
 - The layout, footer, and styles are in `_layouts/`, `_includes/`, and `assets/css/`. Please ask before changing these.
 
-## Branches
+## Branches and pull requests
 
-- `dev` is where all work happens. The live test site, https://v-cane.github.io/, is built from `dev`, so changes there appear a minute or two after they are merged.
-- `main` is the reviewed version of the site. Josh merges `dev` into `main`.
-- **Always base your changes on `dev`, and open pull requests into `dev`, not `main`.**
+All changes go through a pull request, so someone can review them before they reach the live site.
+
+- `main` is the published version of the site.
+- For each change, create your own branch from `main`, with a short name that describes the change (for example `mechanics-section` or `sensor-photos`).
+- Keep each branch to one topic. Several small pull requests are easier to review than one large one.
+- When your change is ready, open a pull request from your branch into `main`. A maintainer reviews it, may ask for changes, and merges it.
+- After your pull request is merged, you can delete your branch. Start a new branch from the latest `main` for your next change.
 
 ## Writing a page
 
@@ -73,24 +77,44 @@ Don't use color alone to convey meaning, and don't add custom colors or fonts to
 
 ### Option 1: edit on GitHub (no setup needed)
 
-1. Go to https://github.com/v-cane/v-cane.github.io and switch to the `dev` branch with the branch selector.
+1. Go to https://github.com/v-cane/v-cane.github.io. Make sure the branch selector shows `main`.
 2. Open the page file you want to change and choose the edit (pencil) button.
 3. Make your changes, then choose "Commit changes".
-4. Select "Create a new branch for this commit and start a pull request", give the branch a short name, and continue.
-5. On the pull request page, make sure the base branch is `dev`, describe what you changed, and create the pull request.
+4. Select "Create a new branch for this commit and start a pull request", give the branch a short descriptive name, and continue.
+5. On the pull request page, check that the base branch is `main`, describe what you changed and why, and create the pull request.
 
-To add an image this way, open the `assets/images/` folder on the `dev` branch, choose "Add file", then "Upload files", and follow the same steps.
+To make more changes for the same pull request, switch to your branch with the branch selector, edit files there, and commit directly to your branch. The pull request updates automatically.
+
+To add an image, switch to your branch (or start from `main` and create a new branch as above), open the `assets/images/` folder, choose "Add file", then "Upload files", and commit.
 
 ### Option 2: work on your own computer
 
 ```
 git clone https://github.com/v-cane/v-cane.github.io.git
 cd v-cane.github.io
-git checkout dev
-git checkout -b my-change
+git checkout main
+git pull
+git checkout -b mechanics-section
 ```
 
-Edit the files, preview them (see below), then commit, push your branch, and open a pull request into `dev`.
+Edit the files and preview them (see below). Then commit, push your branch, and open a pull request into `main`:
+
+```
+git add .
+git commit -m "Add mechanics section to How it Works"
+git push -u origin mechanics-section
+```
+
+GitHub shows a link to open the pull request after you push.
+
+If `main` changes while you're working, update your branch before asking for review:
+
+```
+git checkout main
+git pull
+git checkout mechanics-section
+git merge main
+```
 
 ## Previewing your changes locally
 

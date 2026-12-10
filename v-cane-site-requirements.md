@@ -65,7 +65,7 @@ This section describes the overall requirements for the site.
 ### Site maintenance and contributors
 
 - ✅ Page content is written in Markdown so that non-developers can edit it
-- ✅ The M.Eng students may contribute content (especially How it Works) through pull requests into `dev`. A short `CONTRIBUTING.md` in the repo explains how to edit a page, add an image with alt text, and preview changes.
+- ✅ The M.Eng students may contribute content (especially How it Works) through pull requests from their own branches into `main`. A short `CONTRIBUTING.md` in the repo explains how to edit a page, add an image with alt text, and preview changes.
 
 ## Content
 
