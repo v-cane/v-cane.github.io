@@ -1,0 +1,24 @@
+title: VCane
+tagline: "Virtual Contactless Haptic Wayfinding for Blind Travelers"
+description: >-
+  VCane is a hand-held device concept that uses directional haptic
+  feedback to simulate a white cane without physical contact.
+lang: en
+baseurl: ""
+url: "https://v-cane.github.io"
+repo: v-cane/v-cane.github.io
+
+# No third-party theme: the site uses its own layouts.
+theme: null
+
+# Internal documents and dev files are not published.
+exclude:
+  - v-cane-site-requirements.md
+  - v-cane-work-plan.md
+  - README.md
+  - LICENSE
+  - LICENSE-CONTENT
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
