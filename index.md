@@ -16,6 +16,8 @@ VCane includes a pair of flywheels inside the handle spinning in opposite direct
 
 Instead of a physical touch, VCane uses an array of lidar sensors to measure how far away an object is, as well as how its surface is oriented relative to the virtual cane. A computer in the handle instantly turns this information into force feedback that simulates the virtual cane.
 
+[More about how VCane works](/how-it-works/)
+
 ## Who and where
 
-VCane was conceived by Josh Miele and proposed to the Fung Institute at the University of California, Berkeley as an engineering capstone project for the 2026–27 cohort of Master of Engineering students. A team of four M.Eng students is spending two semesters developing and testing prototypes and working with users to understand the requirements and potential use cases for VCane. The capstone project showcase is on May 5, 2027, and is open to the public. The location will be announced.
+VCane was conceived by Josh Miele and proposed to the [Fung Institute](https://funginstitute.berkeley.edu/) at the University of California, Berkeley as an engineering capstone project for the 2026–27 cohort of Master of Engineering students. A team of four M.Eng students is spending two semesters developing and testing prototypes and working with users to understand the requirements and potential use cases for VCane. The capstone project showcase is on May 5, 2027, and is open to the public. The location will be announced.
