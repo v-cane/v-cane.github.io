@@ -1,0 +1,13 @@
+<nav class="site-nav" aria-label="Main">
+  <ul>
+    {% for item in site.data.navigation %}
+      <li>
+        {% if page.url == item.url %}
+          <span class="nav-current" aria-current="page">{{ item.title | escape }}</span>
+        {% else %}
+          <a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+</nav>

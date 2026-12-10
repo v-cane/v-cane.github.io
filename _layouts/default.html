@@ -3,16 +3,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.url != "/" and page.title %}{{ page.title }} — {{ site.title }}{% else %}{{ site.title }} — {{ site.tagline }}{% endif %}</title>
+  {% assign is_home = false %}
+  {% if page.url == "/" %}{% assign is_home = true %}{% endif %}
+  <title>{% if is_home == false and page.title %}{{ page.title | escape }} — {{ site.title | escape }}{% else %}{{ site.title | escape }} — {{ site.tagline | escape }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | strip | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
 <body>
-  <!-- Temporary minimal layout; replaced by the full site template in step 2. -->
-  <header>
-    <h1>{{ site.title }}</h1>
-    <p>{{ site.tagline }}</p>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-banner">
+    <h1 class="site-title">{{ site.title | escape }}</h1>
+    <p class="site-tagline">{{ site.tagline | escape }}</p>
   </header>
-  <main>
-{{ content }}
-  </main>
+
+  <div class="site-body">
+    {% include nav.html %}
+
+    <main id="main-content" class="site-main" tabindex="-1">
+      {% unless is_home %}
+        <h2 class="page-title">{{ page.title | escape }}</h2>
+      {% endunless %}
+      {{ content }}
+    </main>
+  </div>
+
+  {% include footer.html %}
+
+  <script>
+    // On page load, move screen reader focus to the first H2 in the main
+    // content, so reading starts at the page's content rather than the banner.
+    // Skipped when the URL points at a specific spot on the page (#anchor).
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.location.hash) return;
+      var main = document.getElementById('main-content');
+      var target = main && main.querySelector('h2');
+      if (!target) target = main;
+      if (target) {
+        if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+        target.focus();
+      }
+    });
+  </script>
 </body>
 </html>
