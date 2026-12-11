@@ -7,7 +7,7 @@ lang: en
 # Build timestamps in the footer are shown in Pacific time.
 timezone: America/Los_Angeles
 baseurl: ""
-url: "https://v-cane.github.io"
+url: "https://vcane.org"
 repo: v-cane/v-cane.github.io
 
 # No third-party theme: the site uses its own layouts.
