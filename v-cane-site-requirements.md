@@ -37,7 +37,7 @@ This section describes the overall requirements for the site.
   - Date and time of the latest site build, in Pacific time, in a readable format such as "December 10, 2026, 1:48 PM PT"
   - License: content under CC BY 4.0, site code under the MIT License (`LICENSE-CONTENT` and `LICENSE` files in the repo)
   - "File an issue" link that opens a new GitHub issue in the site repo, with the issue title and body pre-filled with the current page's name and URL (as on the CAOS site). There is no contact form; the accessibility statement also gives accessibility@vcane.org for people who don't use GitHub.
-- 🔲 A 404 page using the site template, with a link to the home page
+- ✅ A 404 page using the site template, with a link to the home page
 
 ### Visual design
 
@@ -64,8 +64,8 @@ This section describes the overall requirements for the site.
 
 ### Site maintenance and contributors
 
-- 🔲 Page content is written in Markdown so that non-developers can edit it
-- 🔲 The M.Eng students may contribute content (especially How it Works) through pull requests. A short `CONTRIBUTING.md` in the repo explains how to edit a page, add an image with alt text, and preview changes.
+- ✅ Page content is written in Markdown so that non-developers can edit it
+- ✅ The M.Eng students may contribute content (especially How it Works) through pull requests from their own branches into `main`. A short `CONTRIBUTING.md` in the repo explains how to edit a page, add an image with alt text, and preview changes.
 
 ## Content
 
