@@ -4,6 +4,8 @@ title: Community
 permalink: /community/
 ---
 
+VCane was conceived by Josh Miele and proposed to the [Fung Institute](https://funginstitute.berkeley.edu/) at the University of California, Berkeley as an engineering capstone project for the 2026–27 cohort of Master of Engineering students. A team of four M.Eng students is spending two semesters developing and testing prototypes and working with users to understand the requirements and potential use cases for VCane. The capstone project showcase is on May 5, 2027, and is open to the public. The location will be announced.
+
 ### Contributors
 
 - Aditya Chary
