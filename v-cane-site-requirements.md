@@ -45,7 +45,7 @@ This section describes the overall requirements for the site.
 
 ### Site accessibility requirements
 
-- 🔲 Screen reader usability everywhere. Usability matters more than technical compliance.
+- ✅ Screen reader usability everywhere. Usability matters more than technical compliance. (Confirmed by Josh's NVDA pass, December 10, 2026, including the footer issue link announcing "opens in a new tab" on focus.)
 - ✅ 4.5:1 minimum contrast for all text and for meaningful non-text elements
 - ✅ Sans-serif font, minimum 12pt (16px) body text
 - ✅ All graphics include alt text (no images yet; `CONTRIBUTING.md` requires alt text for new ones)
