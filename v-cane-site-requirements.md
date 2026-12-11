@@ -13,12 +13,12 @@ This section describes the overall requirements for the site.
 - ✅ Built with Jekyll on GitHub Pages
 - 🔲 Custom domain: vcane.org (we own it), configured with a `CNAME` file and DNS records, HTTPS enforced
 - ✅ This requirements file lives in the repo root and is excluded from the Jekyll build (internal document, not a published page)
-- 🔲 The site's starting point is the CAOS site (`center4aos/caostest`): reuse its accessibility patterns, footer feedback link, and build setup, adapted to the VCane layout below
+- ✅ The site's starting point is the CAOS site (`center4aos/caostest`): reuse its accessibility patterns, footer feedback link, and build setup, adapted to the VCane layout below
 - ✅ No analytics, tracking, or cookies
 
 ### Site template (applies to all pages)
 
-- 🔲 Banner: VCane logo (when available) and "VCane" as the H1, with the tag line "Virtual Contactless Haptic Wayfinding for Blind Travelers". Until a logo file exists, the banner is text only.
+- ✅ Banner: VCane logo (when available) and "VCane" as the H1, with the tag line "Virtual Contactless Haptic Wayfinding for Blind Travelers". Until a logo file exists, the banner is text only. (Text-only banner done; logo deferred until a file exists.)
 - ✅ Skip to main content link
 - ✅ Navigation menu, listing the pages in site-map order
   - Markup: a `<nav aria-label="Main">` landmark containing a plain list of links; no heading inside the nav
@@ -36,22 +36,22 @@ This section describes the overall requirements for the site.
   - Link to the accessibility statement
   - Date and time of the latest site build, in Pacific time, in a readable format such as "December 10, 2026, 1:48 PM PT"
   - License: content under CC BY 4.0, site code under the MIT License (`LICENSE-CONTENT` and `LICENSE` files in the repo)
-  - "File an issue" link that opens a new GitHub issue in the site repo, with the issue title and body pre-filled with the current page's name and URL (as on the CAOS site). There is no contact form; the accessibility statement also gives accessibility@vcane.org for people who don't use GitHub.
+  - "File an issue" link that opens a new GitHub issue in the site repo, with the issue title and body pre-filled with the current page's name and URL (as on the CAOS site). It opens in a new tab, with the hover text (and screen reader description) "Opens in a new tab". This is the only link on the site that opens in a new tab. There is no contact form; the accessibility statement also gives accessibility@vcane.org for people who don't use GitHub.
 - ✅ A 404 page using the site template, with a link to the home page
 
 ### Visual design
 
-- 🔲 Simple, clean, high-contrast palette. No brand colors have been chosen yet; colors must meet the contrast requirement below and can be changed later.
+- ✅ Simple, clean, high-contrast palette. No brand colors have been chosen yet; colors must meet the contrast requirement below and can be changed later.
 
 ### Site accessibility requirements
 
 - 🔲 Screen reader usability everywhere. Usability matters more than technical compliance.
-- 🔲 4.5:1 minimum contrast for all text and for meaningful non-text elements
-- 🔲 Sans-serif font, minimum 12pt (16px) body text
-- 🔲 All graphics include alt text
-- 🔲 The navigation menu shows the current page both visually (color plus a non-color cue such as bold or an underline) and to screen readers (`aria-current="page"`)
-- 🔲 Full keyboard access with a visible focus indicator
-- 🔲 Landmarks: banner, navigation, main, and footer (contentinfo)
+- ✅ 4.5:1 minimum contrast for all text and for meaningful non-text elements
+- ✅ Sans-serif font, minimum 12pt (16px) body text
+- ✅ All graphics include alt text (no images yet; `CONTRIBUTING.md` requires alt text for new ones)
+- ✅ The navigation menu shows the current page both visually (color plus a non-color cue such as bold or an underline) and to screen readers (`aria-current="page"`)
+- ✅ Full keyboard access with a visible focus indicator
+- ✅ Landmarks: banner, navigation, main, and footer (contentinfo)
 - ✅ Accessibility statement link leads to `accessibility.md`
 - Media accessibility (captions, audio description) is not a requirement at this stage.
 
@@ -76,7 +76,7 @@ This section describes the overall requirements for the site.
 - ✅ How it Works: mechanics, sensors, UX
 - ✅ Community: the Berkeley team, invitation to contribute
 - ✅ FAQs
-- 🔲 Accessibility Statement (linked from the footer, not listed in the navigation menu)
+- ✅ Accessibility Statement (linked from the footer, not listed in the navigation menu)
 
 Pages without finished content go live at launch with a short note saying that content is coming soon, so the site's structure is visible from the start.
 
